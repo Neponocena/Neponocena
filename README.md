@@ -1,18 +1,27 @@
-# 👋 Olá me chamo Pedro. Eu sou um Desenvolvedor Back-End
+## 👋 Olá, eu sou o Pedro Neponocena
 
-> `PHP · JavaScript · Python · C#`
+**Desenvolvedor Júnior | Analista de Dados Júnior**
 
-## Sobre mim
+> `PHP · Python · JavaScript · SQL/MySQL · APIs REST · Power BI`
 
-Desenvolvedor Back-End em início de carreira, com experiência em **PHP**, **JavaScript**, **Python** e **C#**. Possuo conhecimentos em HTML5 e CSS para integração com o front-end, com foco no desenvolvimento de **soluções eficientes e escaláveis**.
+Graduado em **Análise e Desenvolvimento de Sistemas (UNIP, dez/2026)**. Atuei como desenvolvedor back-end na A2W Tecnologia (fev–nov/2026), com PHP, JavaScript, APIs REST e MySQL, além de automações, tratamento de dados e dashboards com Python. Antes disso, fui analista de suporte júnior, trabalhando com GLPI, Active Directory e Office 365.
 
-Tenho background como **Analista de Suporte Júnior**, com atuação em resolução de problemas técnicos, suporte remoto e administração de ambientes Windows, Active Directory e Office 365 — o que fortalece minha visão prática na construção de sistemas.
+## 🛠️ Stack principal
 
----
+- **Desenvolvimento:** PHP, Python, JavaScript, C#, HTML5, CSS3, APIs REST, MVC, POO, Git/GitHub
+- **Dados & BI:** SQL, MySQL, Power BI, Excel avançado, dashboards e automações com Python
+- **Modelagem & documentação:** UML, levantamento de requisitos, documentação técnica
+- **Cloud & infra:** Google Cloud Platform, fundamentos de AWS, Active Directory, Office 365
+
+## 📌 Projetos pessoais
+
+- **Sistema de Gestão Financeira Pessoal** — PHP, MVC e MySQL: cadastro, acompanhamento e visualização de gastos pessoais
+- **Conversor de Moedas BRL → USD** — PHP consumindo a API do Banco Central, com a cotação oficial do dia
+- **Calculadora de Média UNIP** — HTML, CSS e JavaScript: média final conforme os critérios da instituição
 
 ## 🎓 Formação
 
-**Análise e Desenvolvimento de Sistemas** · Em andamento
+**Análise e Desenvolvimento de Sistemas** · Concluído em dez/2026
 UNIP — Universidade Paulista
 
 ---
